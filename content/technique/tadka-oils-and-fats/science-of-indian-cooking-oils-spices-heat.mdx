@@ -1,0 +1,372 @@
+---
+title: "The Science of Indian Cooking: Heat, Oils, Tadka, Spices, Dal and Rice"
+description: "Why Indian cooking techniques work: heat transfer, oil smoke points and FSSAI's 25% TPC limit, tadka order, onion browning, spice chemistry, pulse softening, rice starch and arsenic removal, and gravy emulsions."
+slug: science-of-indian-cooking-oils-spices-heat
+hub: food
+category: technique
+subcategory: tadka-oils-and-fats
+tags: [indian-cooking-science, tadka, cooking-oils, spices, dal, rice, maillard, fssai, ruco, india-vs-world]
+type: pillar
+tldr: "Indian cooking is a sequence of controlled physical and chemical steps: dry-roasting spices to build new aroma compounds, blooming whole spices in hot fat to extract fat-soluble flavours, browning onions through Maillard reactions and caramelisation, simmering dals after soaking so pectins break down before acid enters the pot, and managing rice starch by washing and soaking. Keep frying oil below its smoke point and never reuse commercial or home oil past FSSAI's 25% Total Polar Compounds limit."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+sources:
+  - https://fssai.gov.in/about-ruco
+  - https://fssai.gov.in/docs/standards/faqpdf/FAQs_Oils_09_08_2019.pdf
+  - https://fssai.gov.in/upload/uploadfiles/files/Gazette_Notification_Quality_Vegetable_Oil_03_11_2017.pdf
+  - https://fssai.gov.in/upload/advisories/2022/01/61f381c576d16SOP_Cooking_Oil_28_01_2022.pdf
+  - https://main.icmr.nic.in/sites/default/files/upload_documents/DGI_07th_May_2024_fin.pdf
+  - https://pubmed.ncbi.nlm.nih.gov/33153748/
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking
+  - https://webbook.nist.gov/chemistry/fluid/
+---
+
+## In short
+
+- **Heat drives every step.** Water in a pan caps temperature at 100 degrees C at sea level. Browning, spice blooming and crisping happen only above 130 degrees C, once surface water leaves or hot oil replaces it.
+- **Tadka is solvent extraction.** Most key aroma molecules in cumin, mustard, fenugreek, asafoetida and chilli are fat-soluble. Heating them briefly in oil or ghee dissolves those compounds into the fat so they spread across the entire dish.
+- **Order matters more than recipe precision.** Put whole spices in hot fat first, ground spices in cooler fat or wet onion-tomato paste, and sour ingredients like tomato or tamarind only after dals and beans turn soft.
+- **Oil safety has a hard legal ceiling in India.** FSSAI bans using cooking oil once its **Total Polar Compounds (TPC)** exceed **25%** (fresh oil must be at or below 15% TPC). Food businesses frying with more than 50 litres a day must keep records and hand used oil to authorised RUCO collectors.
+- **Starch and pectin explain rice and dal.** Washing and soaking rice controls surface starch and cuts cooking time; parboiling with absorption removes a large share of inorganic arsenic. Soaking dals and withholding salt and acid until the right stage prevents hard skins.
+
+## Why Indian cooking rewards understanding the mechanism
+
+Most Indian home recipes pass down as sensory cues: "cook until the oil separates", "fry until the raw smell goes", "wait for three whistles", "roast until fragrant". Those cues work because they point to real physical transitions. When you know what each cue means chemically, you stop guessing when you switch stoves, change pans, cook at a different altitude or scale a dish for guests.
+
+This pillar guide maps the six core mechanisms of an everyday Indian kitchen: heat transfer, cooking fats and oil safety, tadka and spice chemistry, onion-tomato gravy bases, dal and legume softening, and rice and grain starch behaviour. Each major section links to a focused supporting guide with worked ratios, troubleshooting tables and kitchen tests.
+
+```mermaid
+flowchart TD
+  A[1. Choose pan and heat<br/>Conduction, steam, or oil] --> B[2. Manage the fat<br/>Smoke point and oil reuse limit]
+  B --> C[3. Extract spice flavour<br/>Dry toast vs oil tadka]
+  C --> D[4. Build the base<br/>Sweat, brown onions, evaporate water]
+  D --> E[5. Cook core starch or protein<br/>Dal pectin, rice starch, pressure]
+  E --> F[6. Balance and finish<br/>Acid, salt, fresh herbs, second tadka]
+```
+
+## 1. Heat transfer in an Indian kitchen
+
+Every cooking method moves thermal energy from a heat source into food through three routes: **conduction** (direct contact with metal or oil), **convection** (moving water, steam, hot oil or oven air), and **radiation** (glowing coals, tandoor walls or an OTG heating rod).
+
+### The 100 degrees C wall
+
+As long as liquid water sits on the surface of food in an open pot at sea level, the temperature at that surface stays stuck near **100 degrees C**. Heat going into the pot turns liquid water into steam (latent heat of vaporisation) instead of raising the temperature.
+
+That single fact explains three common kitchen frustrations:
+
+1. **Overcrowded onions steam instead of browning.** Maillard browning speeds up above about **140 degrees C**. If you dump four sliced onions into a small kadhai with little oil, water pours out faster than it can evaporate. The onions turn pale and sweet-soft rather than deep golden.
+2. **Wet paneer or potatoes will not crisp.** Surface moisture boils off first, absorbing energy and pushing oil away with steam splatters. Patting dry or dusting lightly with starch clears the 100 degrees C wall faster.
+3. **"Oil separates from masala" is really a dehydration signal.** While water remains in a blended onion-tomato paste, the fat stays dispersed in a watery suspension. Once most free water boils away, the temperature rises past 100 degrees C, the emulsion breaks, and oil pools around the edges. That tells you the raw water-soluble sulphur compounds in onion and garlic have cooked off and browning can begin.
+
+### Temperature zones that govern Indian dishes
+
+| Temperature zone | What happens physically and chemically | Indian kitchen examples |
+| --- | --- | --- |
+| 60 to 80 degrees C | Milk proteins begin to denature; gentle curdling and enzyme inactivation | Warm milk for setting dahi (40 to 45 degrees C); simmering kheer without scorching |
+| 85 to 95 degrees C | Gentle simmering; meat collagen slowly turns to gelatin without toughening fibres | Slow-cooked dum dishes, simmering rasam without boiling away volatile aromatics |
+| 100 degrees C | Water boils at sea level; starches gelatinise; surface browning paused | Open-pot rice, boiling potatoes, steaming idli and modak |
+| 115 to 121 degrees C | Pressurised steam inside a sealed cooker (~1 bar gauge) | Fast dal, rajma, chana and mutton softening in a pressure cooker |
+| 140 to 165 degrees C | Maillard reaction between amino acids and reducing sugars accelerates | Golden bhuna onions, toasted roti spots, dry-roasting cumin and coriander |
+| 170 to 190 degrees C | Standard deep-frying zone; rapid surface dehydration creates crisp crusts | Poori, samosa, pakora, vada, bhatura |
+| Above 200 to 250 degrees C | High-heat searing; many unrefined oils approach or cross their smoke points | Smoking mustard oil (when desired), high-heat wok tossing, tandoor charring |
+
+If you cook in Bengaluru (about 900 m, water boils around 97 degrees C), Shimla (about 2,200 m, around 93 degrees C) or Leh (about 3,500 m, around 88 degrees C), open-pot boiling loses speed. A sealed pressure cooker restores the 120 degrees C zone regardless of elevation. For full whistle-to-minute charts and BIS cooker rules, read [Pressure cooker science: whistles, timing and altitude](/blog/pressure-cooker-science-whistles-altitude/).
+
+### Gas flame vs induction in practice
+
+Indian households increasingly run both LPG or PNG gas stoves and single- or multi-zone induction cooktops. They heat differently:
+
+- **Gas** heats by hot combustion gases flowing around the base and up the sides of a rounded kadhai. Much of the energy escapes into the kitchen air, so thermal efficiency is lower than induction, but a curved bottom and flame-roasting (baingan bharta, phulka puffing) work naturally.
+- **Induction** induces eddy currents directly inside a ferromagnetic pan base (iron, cast iron, carbon steel, magnetic stainless steel). Heat builds fast right inside the metal base, with almost no side-wall heating unless the pan has a thick clad core. A thin stainless pan on induction can scorch tadka in seconds if you start on maximum wattage.
+
+## 2. Cooking oils, ghee and the science of fats
+
+Fat in Indian cooking plays four distinct roles: it conducts heat above 100 degrees C, dissolves fat-soluble spice compounds, lubricates starch and protein so food feels rich instead of dry, and contributes its own flavour (mustard, sesame, coconut, groundnut, ghee).
+
+### Saturated, monounsaturated and polyunsaturated fats
+
+Every edible oil is a mix of three fatty acid types. Their proportions govern how stable the oil is under high heat:
+
+- **Saturated fatty acids (SFA)** have no double bonds between carbon atoms. They resist oxidation at high heat and tend to be solid or semi-solid at cool room temperatures. Examples: ghee, coconut oil, palm oil.
+- **Monounsaturated fatty acids (MUFA)** have one double bond. They offer good heat stability for everyday sautéing and frying. Examples: groundnut (peanut) oil, mustard oil (rich in erucic acid and oleic acid), olive oil, rice bran oil.
+- **Polyunsaturated fatty acids (PUFA)** have two or more double bonds. They react faster with oxygen when held at high frying temperatures, breaking down into polar compounds and off-flavours sooner. Examples: sunflower, safflower, soybean and corn oil.
+
+### Smoke point is not the whole story
+
+Kitchen charts often rank oils only by **smoke point**, the temperature where visible bluish smoke starts rising from heated oil. Smoke point matters when you heat an empty pan for tadka or poori frying, because smoking oil is actively breaking down and releasing acrolein and irritating fumes.
+
+However, food chemistry studies show that **oxidative stability** (how well an oil resists forming breakdown products during repeated heating) depends strongly on fatty acid saturation and natural antioxidants (such as tocopherols in rice bran oil or polyphenols in virgin oils), not smoke point alone. A highly refined polyunsaturated oil may have a high initial smoke point yet degrade faster over long frying than a moderately high-MUFA oil like groundnut or rice bran oil.
+
+<Chart spec={{
+  type: "bar",
+  title: "Approximate smoke points of common Indian cooking fats (degrees C)",
+  x: { field: "fat", label: "Cooking fat" },
+  y: { field: "c", label: "Approx. smoke point (degrees C)" },
+  data: [
+    { fat: "Unrefined coconut", c: 175 },
+    { fat: "Unrefined sesame", c: 175 },
+    { fat: "Cold-pressed groundnut", c: 160 },
+    { fat: "Ghee (clarified butter)", c: 250 },
+    { fat: "Mustard oil (kachi ghani)", c: 250 },
+    { fat: "Refined groundnut", c: 230 },
+    { fat: "Refined rice bran", c: 230 },
+    { fat: "Refined sunflower", c: 230 }
+  ],
+  note: "Midpoint estimates from food science references; exact values vary by brand, refining level, moisture and prior use."
+}} />
+
+### Matching Indian fats to kitchen jobs
+
+| Cooking fat | Dominant character | Best kitchen uses | Watch-outs |
+| --- | --- | --- | --- |
+| Ghee | Milk fat (~99.5% fat), almost no water or milk solids | Tadka for dal and khichdi, roasting suji and besan, finishing biryani and roti | Butter burns at ~150 degrees C because of milk solids; ghee reaches ~250 degrees C because those solids are removed |
+| Mustard oil (kachi ghani) | Pungent allyl isothiocyanate aroma; high MUFA | Bengali, Odia, Bihari and North Indian curries, achaar, fish frying | Traditional kitchens heat it to a light wisp of smoke and cool briefly to mellow sharpness before adding spices |
+| Groundnut (peanut) oil | Neutral to nutty; high MUFA | Deep-frying pooris, pakoras, chakli; daily West and South Indian sabzi | Unrefined cold-pressed has lower smoke point (~160 degrees C) than refined (~230 degrees C) |
+| Gingelly / sesame oil (til / nallennai) | Nutty, aromatic | South Indian tempering, idli podi, pickles, puliyogare | Unrefined toasted sesame oil is for finishing; unrefined raw sesame works for medium-heat cooking |
+| Coconut oil | High saturated fat (lauric acid); distinct aroma | Kerala curries, avial, banana chips, coastal frying | Solidifies below about 24 degrees C in winter; unrefined smokes near 175 degrees C |
+| Rice bran oil | Neutral taste; balanced MUFA/PUFA; contains oryzanol | Everyday sautéing and deep-frying when you want no oil flavour | Refined product; rotate oils as ICMR-NIN suggests |
+
+### Rotating oils: what ICMR-NIN recommends
+
+The **ICMR-National Institute of Nutrition Dietary Guidelines for Indians (2024)** advise against relying on a single vegetable oil for all meals, because no single oil gives an ideal fatty acid balance. A practical household habit is keeping two or three fats in rotation, for example, mustard or groundnut oil for daily sabzi and frying, sesame or coconut oil for regional dishes, and ghee in small measured amounts for tadka and finishing. Keep total visible fat moderate: the 2024 My Plate for the Day (2,000 kcal pattern) allocates **27 g of visible fats and oils per day**.
+
+### Reusing frying oil and FSSAI's 25% TPC rule
+
+Deep-frying degrades oil through three simultaneous reactions: **hydrolysis** (water from food splits triglycerides into free fatty acids), **oxidation** (oxygen forms peroxides and aldehydes), and **thermal polymerisation** (molecules link into gummy polymers that raise viscosity and make fried snacks oily).
+
+All of those breakdown products together are measured as **Total Polar Compounds (TPC)**.
+
+Under **FSSAI's Food Safety and Standards (Prohibition and Restrictions on Sales) Regulations** and its **RUCO (Repurpose Used Cooking Oil)** framework:
+
+- **Fresh, unused vegetable oil** must have **TPC not more than 15%**.
+- **Used cooking oil** must not exceed **25% TPC**. Once oil crosses 25% TPC, it is legally unfit for human consumption and must not be reused for frying or cooking.
+- **Commercial record-keeping**: FSSAI directs Food Business Operators (FBOs) using **more than 50 litres of edible oil per day for frying** to maintain daily logs (type of oil, quantity used, quantity discarded, date, disposal method, collecting agency) and hand used oil only to FSSAI-authorised RUCO collection agencies for non-food uses such as biodiesel.
+
+At home, you do not have a TPC meter, so follow FSSAI's practical home guidance:
+
+<Callout type="warn" title="When to discard home frying oil">
+Strain cooled oil through a fine cloth or metal mesh right after frying. Burnt crumbs accelerate breakdown on the next use. Never top up old dark oil with fresh oil. Discard frying oil immediately if it turns dark brown, smells rancid or sharp, becomes noticeably thick or sticky, or foams heavily as soon as food hits the pan. Ideally, use small shallow pans so you fry in less oil and finish it within one or two uses rather than storing litres of used oil for weeks.
+</Callout>
+
+## 3. Tadka and spice chemistry
+
+**Tadka** (also called *chhaunk*, *baghaar*, *talisu*, *oggarane*, *phodni* or *phoron* across India) is the signature technique of Indian cooking. It is not merely decorative seasoning. It is rapid thermal extraction in hot fat.
+
+### Fat-soluble vs water-soluble aromatics
+
+Spices owe their flavour to volatile essential oils and non-volatile pungent compounds. Look at where those compounds dissolve:
+
+- **Cumin** (*cuminaldehyde*), **mustard** (*allyl isothiocyanate* formed enzymatically in water, plus oil-soluble aromatics), **fenugreek** (*sotolon*), **asafoetida / hing** (organosulphur compounds), **turmeric** (*curcuminoids*), **red chilli** (*capsaicin*), **clove** (*eugenol*), **cardamom** (*1,8-cineole*, *alpha-terpinyl acetate*) and **cinnamon** (*cinnamaldehyde*) are overwhelmingly **lipophilic (fat-soluble)** or alcohol-soluble, not water-soluble.
+- Drop raw cumin or hing into plain boiling dal water and much of its aroma stays locked inside the spice tissue or floats away in steam. Drop it into hot ghee or oil at **150 to 180 degrees C** for 10 to 20 seconds and the fat ruptures oil glands, dissolves the aroma compounds, and coats every spoonful of the dish when poured in.
+
+### Why tadka has a strict order
+
+Putting every spice into the pan at once burns the delicate ones before the hard ones open up. Order follows particle size, moisture content and thermal tolerance:
+
+```mermaid
+flowchart LR
+  A[1. Heat oil or ghee<br/>160 to 180 C<br/>shimmering, not smoking] --> B[2. Hard whole seeds<br/>Mustard, cumin, fenugreek,<br/>cloves, cardamom, bay leaf]
+  B --> C[3. Dried chillies & hing<br/>5 to 10 seconds<br/>lower heat]
+  C --> D[4. Fresh wet aromatics<br/>Curry leaves, ginger, garlic,<br/>green chillies: cools oil]
+  D --> E[5. Ground spices<br/>Turmeric, Kashmiri chilli,<br/>coriander: off flame or in wet masala]
+```
+
+1. **Mustard seeds first.** They need about 170 to 180 degrees C to pop. When a mustard seed pops, tiny pockets of internal water flash into steam and crack the seed coat, releasing aroma. Unpopped mustard tastes bitter and raw.
+2. **Cumin, fennel, ajwain, whole garam masala next.** They sizzle in 5 to 15 seconds. Watch fenugreek (*methi*) seeds closely: one second past golden brown, methi turns harshly bitter.
+3. **Whole dried red chillies and hing.** Hing scorches in 3 to 5 seconds; add it after lowering the flame or right before wet ingredients.
+4. **Fresh wet aromatics (curry leaves, garlic, ginger, green chillies).** Their water instantly drops the oil temperature, acting as a thermal brake so earlier spices do not burn. Keep a lid nearby: wet curry leaves splatter violently in hot oil.
+5. **Ground powders (turmeric, red chilli powder, coriander, sambar powder) last, often off the flame.** Ground spices have massive surface area and almost no water. They burn in under 5 seconds at 170 degrees C. Either switch off the burner before stirring in red chilli powder for a final dal tadka, or bloom powders inside a wet onion-tomato base where moisture keeps the temperature safe.
+
+### Opening tadka vs finishing tadka (double tadka)
+
+Why do many restaurant dals and classic home recipes use a **first tadka** at the start and a **second tadka** right before serving?
+
+Volatile top notes, especially in garlic, hing, Kashmiri chilli and curry leaves, evaporate during a 20-minute simmer. The opening tadka builds a deep, rounded base flavour infused into the gravy; the finishing tadka in a tablespoon of hot ghee adds bright, fresh volatile aromas that hit your nose the moment the bowl lands on the table.
+
+For dry-roasting temperatures, grinding heat, spice blends (garam masala, panch phutana, sambar powder) and airtight storage life, see the supporting post: [Whole spices: toasting, grinding and storage science](/blog/whole-spices-toasting-grinding-storage-science/).
+
+## 4. Onion-tomato bases and gravy emulsions
+
+Across North, West, East and parts of South Indian cooking, the backbone of hundreds of dishes is the **onion-ginger-garlic-tomato bhuna** (sautéed base). Yet two cooks using the exact same ingredient list often get completely different gravies: one sweet, glossy and cohesive, the other watery, sharp or bitter.
+
+### The four stages of cooking onions
+
+Onions are roughly 89% water, with natural sugars and sulphur-containing amino acid precursors. Cutting an onion breaks cell walls and lets the enzyme *alliinase* produce pungent sulphur compounds (the ones that make you cry). Heat transforms them in four distinct phases:
+
+| Stage | Approx. time (medium heat) | Colour and texture | Flavour profile | Best dishes |
+| --- | --- | --- | --- | --- |
+| Translucent (sweated) | 3 to 5 min | Soft, glossy, pale | Mild sweetness, faint bite | Light sabzis, pulao, poha, upma |
+| Light golden | 8 to 12 min | Edges turning amber | Sweet, rounded, no raw pungency | Dal tadka, everyday North Indian sabzi |
+| Deep golden-brown (bhuna) | 15 to 22 min | Rich mahogany, volume halved | Complex savoury Maillard depth | Rajma, chole, chicken curry, mutton korma |
+| Crisp brown (birista) | 10 to 15 min in ample oil | Dry, crisp, dark caramel | Intense toasted sweetness | Biryani, haleem, Mughlai korma |
+
+**Practical control levers:**
+- **Salt early to sweat faster.** A pinch of salt draws water out of onion cells by osmosis, speeding softening.
+- **Avoid crowding or high flame.** High flame chars onion tips black (bitter carbon) while centres remain raw. Medium heat with steady stirring browns evenly.
+- **A splash of water rescues stuck fond.** When browned bits stick to the bottom of a steel kadhai, add 2 tablespoons of warm water and scrape. That dissolves concentrated Maillard flavour compounds back into the masala instead of letting them burn.
+- **A tiny pinch of baking soda? Use sparingly.** Raising pH slightly speeds the Maillard reaction, turning onions brown in half the time, but it also breaks down onion pectins into mush and leaves a soapy taste if you add more than a tiny pinch (about 1/8 tsp per 500 g onions). For most curries, patience beats soda.
+
+### Why tomatoes go in after onions brown
+
+Tomatoes are roughly 94% water and acidic (pH around 4.0 to 4.6). If you add tomatoes before onions reach your target brownness, two things happen immediately: the flood of water drops the pan back to 100 degrees C, halting browning, and the acidity slows the Maillard reaction (which prefers neutral to slightly alkaline pH).
+
+Wait until onions hit the exact shade you want, cook ginger-garlic paste for 60 to 90 seconds until the raw aroma vanishes, bloom ground spices for 20 to 30 seconds, and **then** add tomatoes with salt. Cook until water evaporates and oil separates again.
+
+### Thickening Indian gravies without cornflour
+
+Traditional Indian kitchens rely on natural emulsions and starches to give gravies body without turning them gluey:
+
+- **Caramelised onion paste** (cell wall polysaccharides + trapped oil)
+- **Nut and seed pastes**: soaked cashews, almonds, melon seeds (*char magaj*), poppy seeds (*khus khus*) or fresh grated coconut. Their natural fats and proteins form creamy oil-in-water emulsions
+- **Curd (dahi)**: whisk smooth at room temperature, lower the flame to minimum, stir continuously until it warms through, and add a pinch of besan or coriander powder to help keep milk proteins from curdling in hot acid
+- **Besan (gram flour)** or **roasted dal paste**: common in Rajasthani, Gujarati and Maharashtrian gravies; must be roasted in oil first so the raw legume smell disappears
+
+Dive deeper into emulsion fixes, rescuing split curd gravies and regional mother gravies in [Indian curry base science: onions, tomatoes and emulsions](/blog/indian-curry-base-onion-tomato-emulsion-science/).
+
+## 5. Dal and legume chemistry: soaking, salt, acid and pectin
+
+India eats more kinds of pulses than almost any other food culture: toor, moong, masoor, urad, chana, rajma, kabuli chana, lobia, moth and kulthi. Yet stubborn, half-cooked rajma or watery dal with hard skins remains a universal frustration.
+
+### What actually makes a dal soft?
+
+Dry pulses stay firm because their cell walls are cemented together by **pectin** molecules cross-linked with **calcium and magnesium ions**. Cooking softens a pulse when heat breaks those pectin bridges so cells separate cleanly into a creamy mash.
+
+Four factors control how fast those bridges break:
+
+1. **Age and storage moisture.** Pulses stored for over a year in hot, humid Indian godowns develop the **"hard-to-cook" (HTC) defect**: phenolic compounds and pectins cross-link more tightly inside the cell walls. Old rajma or chana can take twice as long to cook as fresh-harvest stock.
+2. **Water hardness.** Hard borewell water carries high levels of calcium and magnesium ions, which reinforce pectin cross-links instead of letting them dissolve. If your tap water leaves white scale in kettles, cooking whole beans in filtered water makes a measurable difference.
+3. **Acid (tomato, tamarind, amchur, kokum, curd).** Acids lower the pH, which strengthens pectin bonds and locks the seed coat tight. **Never add tamarind, tomatoes or kokum to raw toor dal, chana or rajma before they are completely tender.** Cook the dal to softness first, then simmer with the sour base.
+4. **Salt and sodium ions.** Contrary to an old kitchen myth, moderate salt in soaking water (about 1% brine, roughly 10 g salt per litre) actually **helps** soften tough whole beans like rajma and kabuli chana. Sodium ions displace calcium and magnesium ions in the seed coat pectin, letting the skin soften evenly so beans split less and cook creamier.
+
+### Soaking: water uptake and anti-nutrients
+
+Soaking whole legumes for 8 to 12 hours rehydrates the starch and protein core evenly so the centre finishes cooking at the same time as the outside. It also reduces water-soluble **oligosaccharides** (raffinose and stachyose, which cause gas) and lowers **phytic acid** slightly, especially when you discard the soaking water and cook in fresh water.
+
+<Callout type="warn" title="Always boil raw kidney beans (rajma) hard">
+Raw red kidney beans contain high levels of a lectin called phytohaemagglutinin. Soak them overnight, discard the soaking water, rinse, and cook at a full rolling boil or inside a pressure cooker until completely soft. Never cook raw rajma in a low-temperature slow cooker without boiling first.
+</Callout>
+
+### Baking soda in chole and rajma
+
+Adding a small pinch of baking soda (*meetha soda*, sodium bicarbonate, roughly 1/4 tsp per 250 g dry beans) raises the pH of the cooking water, dissolving pectin much faster. That is why street-style Amritsari chole turns velvety. Keep the dose tiny: excess baking soda degrades thiamine (vitamin B1), turns beans mushy and leaves a metallic aftertaste.
+
+For a complete pulse-by-pulse soaking, water ratio and troubleshooting guide, read [Dal and legume cooking science: soaking, salt, acid and hard water](/blog/dal-soaking-salt-acid-cooking-science/).
+
+## 6. Rice, starch and safer cooking methods
+
+Why does aged basmati cook into long, separate grains for biryani while Gobindobhog, Sona Masoori or Kolam turn softly cohesive for everyday dal-chawal, and short-grain idli rice grinds into airy batter? The answer is **starch ratio**.
+
+### Amylose vs amylopectin
+
+Rice starch is made of two glucose polymers:
+
+- **Amylose** is a long, mostly straight chain. High-amylose rices (like aged basmati, parboiled *sella* or *ukda* rice) absorb plenty of water, hold their shape, and stay dry and separate after cooking.
+- **Amylopectin** is a heavily branched chain. High-amylopectin rices (short-grain, sticky, glutinous, and freshly harvested rice) release sticky gel easily and clump together.
+
+**Ageing** matters too. Freshly harvested paddy has more active enzymes and softer cell walls, so new-crop rice cooks mushy with less water. Aged basmati (stored 12 to 24 months) has firmer cell walls and lower free moisture, so each grain elongates cleanly during steaming without bursting.
+
+### Washing, soaking and resting
+
+- **Washing 3 to 4 times** removes loose milling starch dust sitting on the outside of grains. That loose starch turns into surface glue if left in the pot.
+- **Soaking aged basmati for 30 minutes** lets water penetrate the centre of the grain. When the grain hits boiling water, the core gelatinises fast enough that the outside does not overcook and split while waiting.
+- **Resting 5 to 10 minutes covered after switching off the heat** lets moisture redistribute from the wet outer rim into the centre and firms up the starch gel. Stirring piping-hot rice right off the flame shears fragile grains into broken mush.
+
+### Cutting inorganic arsenic in rice: the PBA method
+
+Rice absorbs more inorganic arsenic from flooded paddy soil than most other cereal crops. Researchers at the University of Sheffield (Menon et al., 2021) tested a simple home technique called **Parboiling with Absorption (PBA)**:
+
+1. Bring **4 cups of fresh water per 1 cup of raw rice** to a full boil.
+2. Add the rice and **parboil for 5 minutes**.
+3. **Discard all the parboiling water** (which carries out dissolved inorganic arsenic).
+4. Add **2 cups of fresh water per 1 cup of rice**, cover tightly, and cook on low heat until all water is absorbed.
+
+In the Sheffield study, PBA removed **54% of inorganic arsenic from brown rice** and **73% from white rice**, while preserving most mineral micronutrients better than traditional excess-water draining alone.
+
+For full rice variety ratios, biryani parboiling timing, millet hydration science and safe rice cooling (preventing *Bacillus cereus*), read [Rice and millet cooking science: starch, soaking and arsenic removal](/blog/rice-cooking-science-starch-soaking-arsenic/).
+
+## 7. Scaling recipes and kitchen conversions
+
+Indian recipes rarely scale linearly, especially salt, chilli, whole spices and cooking liquid.
+
+- **Salt and hot chillies** scale at about **0.75x to 0.85x** when you double or triple a dish; taste and adjust at the end.
+- **Whole spices (cloves, black cardamom, cinnamon, star anise)** scale at about **0.65x to 0.75x** when doubling; their strong eugenol and cineole notes quickly overpower large pots.
+- **Evaporation does not double** when you double a recipe in the same pot. Because the surface area of the pot stays the same, a doubled curry needs **less than 2x the water** unless you move to a much wider vessel.
+- **Katori and cup confusion**: a US cup is 236.6 ml, an Indian metric cup is 250 ml, and a home katori ranges from 120 ml to 200 ml. Measuring dry staples (atta, maida, rice, sugar) by grams on a Rs 300 digital kitchen scale removes the biggest source of recipe failure.
+
+<ToolLink app="dev-tools" tool="unit-convert" label="Convert cups, grams, millilitres and temperatures" />
+
+For exact gram-weight tables of Indian pantry ingredients and scaling rules, read [Indian recipe scaling: cups, grams and katori conversions](/blog/indian-recipe-scaling-cups-grams-katori-guide/).
+
+## 8. India vs the world: how techniques compare
+
+Indian cooking shares underlying chemistry with French, Chinese, Mexican and Japanese kitchens, even when the tools and flavour profiles look worlds apart.
+
+| Technique | Indian kitchen | Global parallel | Shared science |
+| --- | --- | --- | --- |
+| Aromatic fat base | Tadka (spices bloomed in oil/ghee) + onion-ginger-garlic-tomato bhuna | French *mirepoix* / *soffritto*, Cajun *trinity*, Chinese *ginger-scallion-garlic* wok bloom | Fat dissolves lipophilic aroma compounds; slow dehydration enables Maillard browning |
+| Pressurised legume cooking | Stovetop whistle pressure cooker (IS 2347, ~1 bar gauge) | European spring-valve cooker (EN 12778), US electric multicooker | Raising boiling point to ~120 degrees C accelerates pectin and collagen breakdown |
+| Frying oil regulation | FSSAI 25% TPC cap; RUCO mandatory records above 50 L/day | EU countries (e.g., Germany, France, Spain, Belgium) typically enforce 24% to 25% TPC caps; US lacks a single federal TPC limit | Polar compounds rise reliably with oil oxidation and thermal polymerisation |
+| Acid-balanced finishing | Amchur, tamarind, kokum, nimbu added at the end | French wine/vinegar deglazing, Mexican lime finish, Japanese rice vinegar | Acid brightens flavour perception and cuts fat richness without locking vegetable or bean pectins early |
+| Starch-water rice control | Absorption (pulao), excess-water draining (biryani/everyday East & South India), parboiled rice | Japanese absorption rice cooker, Persian *tahdig* parboil-and-steam, Italian risotto (starch agitation) | Amylose/amylopectin ratio and water volume govern separation vs creaminess |
+
+## Putting the science into a 10-minute dinner check
+
+When a dish goes wrong, diagnose the mechanism before blaming the recipe:
+
+| Problem | Most likely scientific cause | Fastest fix next time |
+| --- | --- | --- |
+| Tadka tastes bitter or burnt | Oil too hot or ground spices / methi stayed on high flame too long | Lower flame before hing and powders; add wet aromatics right after seeds pop |
+| Gravy looks watery and separates on the plate | Tomatoes or water added before onions finished browning, or masala not cooked down enough | Brown onions first, cook tomato paste until oil pools, use a little onion or cashew paste to emulsify |
+| Dal skins stay tough even after extra whistles | Old stock, hard water, or tomato/tamarind added before dal softened | Soak in filtered water, pressure cook plain dal first, add sour ingredients only after opening the lid |
+| Rice clumps into mush | Unwashed surface starch, new-crop rice, too much water, or stirred while piping hot | Wash 3 to 4 times, reduce water slightly, rest covered 8 minutes before fluffing with a fork |
+| Fried snacks feel heavy and greasy | Oil too cool (below ~165 degrees C) or degraded old oil with high polar compounds | Preheat oil to 175 to 180 degrees C, fry in small batches so temperature stays up, use fresh oil |
+| Curd splits into grainy flecks in curry | Cold curd hit high heat or acid directly | Whisk room-temperature curd smooth, drop flame to lowest setting, stir continuously until warm |
+
+## Common questions
+
+### Is cold-pressed (kachi ghani) oil always better than refined oil?
+
+Not for every job. Cold-pressed oils keep natural aroma, flavour and some antioxidants, which makes them wonderful for mustard-oil fish, sesame-oil tempering and medium-heat cooking. However, many unrefined oils (like cold-pressed groundnut or unrefined sesame) have lower smoke points than refined equivalents. Match the oil to the heat of the dish and rotate oils across the week.
+
+### Does cooking in a pressure cooker ruin the taste of dal and curries?
+
+Pressure cooking happens inside a sealed pot at about 120 degrees C, so volatile aromas cannot escape and water does not evaporate. What it cannot do well on its own is high-heat Maillard browning at 150 degrees C. The best method combines both: brown your tadka and onion-tomato masala open in the cooker base first, then seal the lid to soften dal or meat fast.
+
+### Should I always throw away soaking water from dal and rajma?
+
+Yes for whole beans like rajma, kabuli chana and kala chana. Discarding soaking water removes some gas-forming oligosaccharides and surface dust, and for raw kidney beans it is part of safe preparation. For clean, washed split dals soaked briefly for 20 to 30 minutes, keeping or discarding the water makes a smaller difference, though fresh water keeps the broth cleaner.
+
+### Why do Indian restaurants get a smoky taste without a tandoor?
+
+Many use the *dhungar* method: placing a small steel bowl with a glowing piece of natural wood charcoal inside the finished pot, dripping a teaspoon of ghee onto the coal, and covering tightly for 2 to 3 minutes. Fat vapours condense onto the surface of the curry, depositing smoky phenols. Use it occasionally rather than daily, as smoke carries combustion byproducts.
+
+## Supporting guides in this series
+
+- [Pressure cooker science: whistles, timing and altitude](/blog/pressure-cooker-science-whistles-altitude/)
+- [Whole spices: toasting, grinding and storage science](/blog/whole-spices-toasting-grinding-storage-science/)
+- [Rice and millet cooking science: starch, soaking and arsenic removal](/blog/rice-cooking-science-starch-soaking-arsenic/)
+- [Dal and legume cooking science: soaking, salt, acid and hard water](/blog/dal-soaking-salt-acid-cooking-science/)
+- [Indian curry base science: onions, tomatoes and emulsions](/blog/indian-curry-base-onion-tomato-emulsion-science/)
+- [Indian recipe scaling: cups, grams and katori conversions](/blog/indian-recipe-scaling-cups-grams-katori-guide/)
+
+## Related posts across the hub
+
+- [How to read a food label in India](/blog/how-to-read-food-labels-india/)
+- [Non-stick cookware and PFAS: what is actually known](/blog/non-stick-pfas-cookware-safety-india/)
+- [Idli and dosa batter: the science of fermentation](/blog/idli-dosa-batter-fermentation-science/)
+
+## Sources
+
+All sources checked on 11 December 2026.
+
+1. FSSAI, About RUCO (Repurpose Used Cooking Oil): fssai.gov.in/about-ruco
+2. FSSAI, Gazette Notification on Quality of Vegetable Oil and Total Polar Compounds (25% TPC limit), 2017, and FAQs on Oils (2019)
+3. FSSAI, SOP on Regulatory Action for Used Cooking Oil (50 L/day FBO record-keeping), 28 January 2022
+4. ICMR-National Institute of Nutrition, Dietary Guidelines for Indians (2024)
+5. Menon M. et al., "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements", Science of the Total Environment, 2021 (PubMed 33153748)
+6. USDA FSIS, High-Altitude Cooking and Food Safety
+7. NIST Chemistry WebBook, Thermophysical Properties of Fluid Systems (water boiling points)
