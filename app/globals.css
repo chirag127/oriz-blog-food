@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "@chirag127/layout/theme.css";
+@plugin "@tailwindcss/typography";
+
+/* Scan compiled oriz-kit packages so Tailwind emits all utility classes they use. */
+@source "../node_modules/@chirag127/layout/dist";
+@source "../node_modules/@chirag127/consent/dist";
+@source "../node_modules/@chirag127/ads/dist";
+
+/* Validated categorical chart palette (light & dark selected steps, CVD Delta E > 26). */
+:root {
+  --chart-1: #257de0;
+  --chart-2: #f47230;
+  --chart-3: #00b894;
+  --chart-4: #f2a600;
+  --chart-grid: oklch(90% 0 0);
+  --chart-axis: oklch(45% 0 0);
+}
+
+.dark {
+  --chart-1: #338ced;
+  --chart-2: #e76624;
+  --chart-3: #00a888;
+  --chart-4: #d28e05;
+  --chart-grid: oklch(100% 0 0 / 0.14);
+  --chart-axis: oklch(72% 0 0);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Prose tweaks to match the neutral oriz-kit theme cleanly in light and dark. */
+.blog-prose {
+  --tw-prose-body: var(--foreground);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-lead: var(--muted-foreground);
+  --tw-prose-links: var(--foreground);
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--muted-foreground);
+  --tw-prose-bullets: var(--muted-foreground);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--foreground);
+  --tw-prose-quote-borders: var(--border);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-pre-code: var(--foreground);
+  --tw-prose-pre-bg: var(--muted);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+}
+
+.blog-prose :is(h2, h3, h4) {
+  scroll-margin-top: 1.5rem;
+}
+
+.blog-prose a:not([data-plain-link]) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--muted-foreground);
+}
+
+.blog-prose a:not([data-plain-link]):hover {
+  text-decoration-color: var(--foreground);
+}
