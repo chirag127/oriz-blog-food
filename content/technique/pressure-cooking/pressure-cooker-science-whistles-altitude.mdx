@@ -1,0 +1,200 @@
+---
+title: "Pressure Cooker Science: Whistles, Timing, Altitude and Safety"
+description: "How a pressure cooker really works: why food cooks faster at about 120 degrees C, what a whistle means, whistle-to-minute timing for dal, rice and chana, cooking at high altitude, the BIS ISI rule (IS 2347), and safety checks."
+slug: pressure-cooker-science-whistles-altitude
+hub: food
+category: technique
+subcategory: pressure-cooking
+tags: [pressure-cooker, whistles, dal, rice, altitude, bis, is-2347, kitchen-safety]
+type: supporting
+tldr: "A pressure cooker traps steam so the pressure inside rises by about 1 bar, which raises the boiling point of water from 100 to about 120 degrees C. At that temperature dal and beans soften several times faster. A whistle only tells you the pressure has peaked once; time from the first whistle and lower the flame instead of counting many whistles. At high altitude water boils below 100 degrees C, so a cooker matters even more. In India every domestic pressure cooker must carry the BIS ISI mark for IS 2347:2017."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+pillar: how-to-read-food-labels-india
+sources:
+  - https://www.bis.gov.in/wp-content/uploads/2020/01/Pressure_cooker_QCO.pdf
+  - https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1773998
+  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1852508&reg=48&lang=2
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking
+  - https://webbook.nist.gov/chemistry/fluid/
+---
+
+## In short
+
+- A pressure cooker is a sealed pot. Steam cannot escape, so pressure inside rises. At about **1 bar above normal air pressure**, water boils at about **120 degrees C** instead of 100 degrees C.
+- Cooking reactions that soften beans, dal and tough meat speed up a lot at that higher temperature. That is the whole trick.
+- **A whistle is a pressure release, not a timer.** The first whistle tells you the cooker has reached full pressure. After that, lower the flame and cook by minutes.
+- **At high altitude** water boils below 100 degrees C (about 90 degrees C at 3,000 m), so open-pot cooking gets slow. A pressure cooker brings the temperature back up.
+- In India, every domestic pressure cooker must meet **IS 2347:2017** and carry the **BIS ISI mark** under the Domestic Pressure Cooker (Quality Control) Order, 2020. This applies to online sellers too.
+
+## How it works
+
+Water boils when its vapour pressure equals the pressure around it. At sea level, that pressure is about 1 atmosphere (about 1.01 bar), and water boils at 100 degrees C. Raise the pressure around the water and it needs to get hotter before it can boil.
+
+```mermaid
+flowchart LR
+  A[Heat the sealed cooker] --> B[Water turns to steam]
+  B --> C[Steam cannot escape<br/>pressure rises]
+  C --> D[Boiling point rises<br/>to about 120 degrees C]
+  D --> E[Weight lifts at set pressure<br/>steam escapes: whistle]
+  E --> F[Pressure held near the set point<br/>food cooks hotter and faster]
+```
+
+The weight (the "whistle" or regulator) on the vent sits on a small pipe. When the force of the steam pushes harder than the weight, it lifts, lets steam out with the familiar whistle, and drops back. This holds the pressure close to a set level. Indian domestic cookers are designed to run at roughly 1 bar (about 15 psi) above atmospheric pressure, similar to many cookers worldwide.
+
+### Boiling point vs pressure
+
+These values come from standard steam tables (for example, the NIST Chemistry WebBook). They are rounded.
+
+<Chart spec={{
+  type: "line",
+  title: "Boiling point of water vs absolute pressure",
+  x: { field: "bar", label: "Absolute pressure (bar)" },
+  y: { field: "c", label: "Boiling point (degrees C)" },
+  data: [
+    { bar: 0.7, c: 90 },
+    { bar: 0.85, c: 95 },
+    { bar: 1.01, c: 100 },
+    { bar: 1.5, c: 111 },
+    { bar: 2.0, c: 120 },
+    { bar: 2.5, c: 127 }
+  ],
+  note: "Rounded steam-table values. A cooker at about 1 bar gauge is about 2 bar absolute."
+}} />
+
+A 20-degree rise sounds small, but the chemical and physical changes in cooking (breaking down the cell walls of pulses, turning collagen in meat into gelatin) speed up sharply with temperature. A common rule of thumb is that cooking time falls to roughly a third or less of open-pot time.
+
+## What a whistle means
+
+Many Indian recipes say "3 whistles" or "5 whistles". That works in the kitchen it was written in, but whistles are a poor timer:
+
+- Whistles come faster on a **high flame** and slower on a low flame.
+- A **fuller cooker** takes longer to reach the first whistle.
+- **Different brands** and weights whistle at slightly different rates.
+
+A better method, used by many experienced cooks:
+
+1. Cook on high heat until the **first whistle**. This means full pressure.
+2. **Lower the flame** to the lowest setting that keeps a gentle hiss or an occasional whistle.
+3. **Time it in minutes** from the first whistle.
+4. Let the pressure **fall naturally** (natural release) for pulses and rice. This keeps cooking the food and stops foaming.
+
+### Timing guide
+
+Times from the first whistle, on low flame, for a 3 to 5 litre cooker with natural release. These are kitchen estimates. Older pulses and hard water take longer.
+
+| Food | Soak | Water (by volume) | Minutes after first whistle |
+| --- | --- | --- | --- |
+| Toor dal (arhar) | Optional, 30 min | 1 : 2.5 to 3 | 6 to 8 |
+| Moong dal (split) | Not needed | 1 : 2.5 | 3 to 5 |
+| Masoor dal (red, split) | Not needed | 1 : 2.5 | 3 to 4 |
+| Chana dal | 1 to 2 hours | 1 : 2.5 | 8 to 10 |
+| White rice | 20 min | 1 : 1.5 to 2 | 2 to 3 |
+| Brown rice | 30 min | 1 : 2.5 | 12 to 15 |
+| Rajma (kidney beans) | 8 hours | Cover by 5 cm | 15 to 20 |
+| Kabuli chana (chickpeas) | 8 hours | Cover by 5 cm | 12 to 18 |
+| Potatoes (whole, medium) | Not needed | 1 cup water | 4 to 6 |
+| Mutton curry (bone-in pieces) | Not needed | Per recipe | 15 to 25 |
+
+<Callout type="warn" title="Rajma needs a full boil">
+Raw red kidney beans contain a lectin (phytohaemagglutinin) that can cause sharp stomach upset. Soak them, throw away the soaking water, and cook them until fully soft at boiling or pressure-cooker temperature. Slow cookers that run below boiling are not enough for raw kidney beans.
+</Callout>
+
+<ToolLink app="dev-tools" tool="unit-convert" label="Convert cups, grams and litres for a recipe" />
+
+## Cooking at high altitude
+
+Air pressure falls as you go higher, so water boils at a lower temperature. The US Department of Agriculture's food safety service notes that water boils at about 1 degree C lower for every 150 m or so (about 2 degrees F per 1,000 ft) of altitude.
+
+| Place (approx. altitude) | Boiling point of water (approx.) |
+| --- | --- |
+| Mumbai, Chennai, Kolkata (sea level) | 100 degrees C |
+| Bengaluru (about 900 m) | 97 degrees C |
+| Shimla (about 2,200 m) | 93 degrees C |
+| Leh (about 3,500 m) | 88 degrees C |
+
+At 88 degrees C, rice and dal can take a very long time to soften in an open pot, and some never get properly soft. This is why pressure cookers are used in Ladakh, the Himalaya and high plateaus around the world.
+
+Tips for the hills:
+
+- Add **more water**, because more evaporates before the cooker seals.
+- Add a few **extra minutes** after the first whistle. A cooker at altitude starts from lower outside pressure, so its peak inside temperature is slightly lower than at sea level.
+- Soak pulses longer.
+
+## Safety
+
+Modern cookers are safe when they are in good condition and used as the maker says. Accidents usually come from a blocked vent, a worn gasket or forcing the lid open.
+
+### Before you cook
+
+- **Check the vent pipe** is clear. Hold the lid up to the light and look through it.
+- **Check the gasket** (rubber ring). Replace it if it is cracked, hard or loose. Use the brand's genuine gasket size.
+- **Check the safety valve** (the metal or rubber plug that melts or pops if pressure gets too high). Never cover it, and replace it if it has blown.
+- **Do not overfill.** Most makers say no more than two-thirds full, and half full for dal, rice and beans, which foam.
+
+### While cooking
+
+- Do not cook foamy foods (dal, rice, oats) on very high heat for a long time. Foam can block the vent. A spoon of oil reduces foaming.
+- If steam stops coming out from the weight for a long time while on heat, turn off the flame. The vent may be blocked.
+
+### After cooking
+
+- **Never force the lid open.** Wait until the pressure has fallen. Lift the weight gently with a spoon only if the recipe allows a quick release and the food is not foamy.
+- Keep children away from the stove while the cooker is in use.
+
+## The BIS rule in India
+
+Under the **Domestic Pressure Cooker (Quality Control) Order, 2020**, which came into force on **1 August 2020**, domestic pressure cookers sold in India must conform to **IS 2347:2017** and bear the **Standard Mark (ISI) under a BIS licence**.
+
+The Central Consumer Protection Authority has taken suo motu action against e-commerce platforms that listed non-compliant pressure cookers, and the government has said that the rule applies whether a cooker is sold online or in a shop.
+
+How to check a cooker:
+
+1. Look for the **ISI mark** with **IS 2347** and a **CM/L licence number** on the body or lid.
+2. Search the licence number on the **BIS Care app** or the BIS website to see whether it is valid and matches the brand.
+3. Be wary of very cheap unbranded cookers online with no ISI details.
+
+## Pressure cookers around the world
+
+| Region | Common type | Usual pressure | Notes |
+| --- | --- | --- | --- |
+| India | Weight-valve ("whistle") and gasket cookers, aluminium and stainless steel | About 1 bar gauge | ISI mark compulsory (IS 2347) |
+| Europe | Spring-valve cookers with pressure indicator | Often 2 settings, up to about 1 bar | Sold under EN 12778 |
+| United States | Electric multicookers and stovetop cookers | Electric often lower than stovetop | UL standards; electric models dominate |
+| Japan and Korea | Electric pressure rice cookers | Varies | Often combined with induction heating |
+
+Electric multicookers often run at a slightly lower pressure than stovetop cookers, so recipes written for them can need a few extra minutes compared with a stovetop cooker.
+
+## Common questions
+
+### Aluminium or stainless steel?
+
+Both are common. Aluminium heats quickly and is light and cheap. Stainless steel lasts longer and is better with sour foods such as tamarind and tomato. Aluminium utensils are covered by a separate BIS order (IS 1660:2024). See the post on [non-stick and cookware safety](/blog/non-stick-pfas-cookware-safety-india/) for more.
+
+### Does pressure cooking destroy nutrients?
+
+All cooking changes nutrients. Because pressure cooking is fast and uses little water, studies generally find it keeps water-soluble vitamins as well as or better than long open boiling, where vitamins leach into water that is thrown away.
+
+### Why did my dal overflow through the whistle?
+
+The cooker was too full or the flame too high. Fill no more than half for dal, add a few drops of oil, and lower the flame after the first whistle.
+
+## Related posts
+
+- [How to read a food label in India](/blog/how-to-read-food-labels-india/) (pillar)
+- [Idli and dosa batter science](/blog/idli-dosa-batter-fermentation-science/)
+- [Non-stick cookware and PFAS](/blog/non-stick-pfas-cookware-safety-india/)
+
+## Sources
+
+All checked on 11 December 2026.
+
+1. BIS, Domestic Pressure Cooker (Quality Control) Order, 2020
+2. PIB, CCPA issues notices to e-commerce entities over non-compliant pressure cookers (PRID 1773998)
+3. PIB, release on pressure cookers sold online and offline needing IS 2347:2017 (PRID 1852508)
+4. USDA FSIS, High altitude cooking and food safety
+5. NIST Chemistry WebBook, thermophysical properties of water (saturation pressure)

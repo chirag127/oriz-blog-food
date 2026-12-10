@@ -1,0 +1,38 @@
+{
+  "hub": "food",
+  "generated": "2026-12-11",
+  "scope": "Every old item whose topic belongs to the food hub. Sources scanned read-only: oriz-site/src/content/library (134 articles), oriz-site/content/blog (476 posts), personal-finance-encyclopedia/legacy (rupee-realism duplicates).",
+  "scan_notes": [
+    "Library (134): no article is about food or cooking. Titles and folders were checked; none map to the food hub.",
+    "personal-finance-encyclopedia/legacy: no food titles (it duplicates the money library set).",
+    "Old blog (476): only three posts are food content, all in the Puri travel series. Other posts that mention food words (weight-loss-guide, free-healthcare, bipolar-medicines) belong to the health hub; it-career-guide and others mention 'cook' or 'recipe' only in passing."
+  ],
+  "items": [
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-8-mahaprasad.mdx",
+      "old_url_guess": "https://blog.oriz.in/blog/puri-travel-guide-bhubaneswar/part-8-mahaprasad/",
+      "new_slug": "odia-food-guide-mahaprasad-dalma-chhena-poda",
+      "status": "merged",
+      "note": "Mahaprasad and Ananda Bazar content rewritten and merged. Visitor logistics (timing, cash) kept briefly; the rest of the pilgrimage guide belongs to the travel hub."
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-25-temple-kitchen.mdx",
+      "old_url_guess": "https://blog.oriz.in/blog/puri-travel-guide-bhubaneswar/part-25-temple-kitchen/",
+      "new_slug": "odia-food-guide-mahaprasad-dalma-chhena-poda",
+      "status": "merged",
+      "note": "Temple kitchen section rewritten. The old '752 hearths' figure was not supported by sources found; the new post gives the range and says so."
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-26-puri-local-food.mdx",
+      "old_url_guess": "https://blog.oriz.in/blog/puri-travel-guide-bhubaneswar/part-26-puri-local-food/",
+      "new_slug": "odia-food-guide-mahaprasad-dalma-chhena-poda",
+      "status": "merged",
+      "note": "Odia dishes section rewritten and expanded with recipes. The markets and hidden-gems sections belong to the travel hub and are not migrated here."
+    }
+  ],
+  "counts": {
+    "migrated": 0,
+    "merged": 3,
+    "pending": 0
+  }
+}
