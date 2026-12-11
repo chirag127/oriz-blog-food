@@ -16,3 +16,4 @@ license: "MIT"
 - Posts: `content/<category>/<subcategory>/<slug>.mdx`. Post URLs are flat at `/blog/food/<slug>/` from the frontmatter `slug`. Authored links `/blog/<slug>/` are rewritten to the hub route at build time.
 - `migration.json`: every old item that belongs to this hub, with status `migrated`, `merged` or `pending`.
 - The site shell lives in `app/`, `components/` and `lib/` in this repo.
+- Repository location: `chirag127/oriz-blog-food` is a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-food/`. `oriz-guides` is a submodule of the top umbrella `chirag127/oriz` at `guides/`. Shared blog assets (the `/blog/` index, RSS, redirects, cross-hub checks, taxonomy rules, the hub template) live in `oriz-guides`.

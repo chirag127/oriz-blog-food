@@ -5,6 +5,16 @@ regional dishes and dining rights, served at `oriz.in/blog/food/`.
 
 Read `okf/index.md` first for architecture, commands and editorial decisions.
 
+## Location
+
+- Repository: `chirag127/oriz-blog-food`.
+- It is a Git submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-food/`.
+- `oriz-guides` is itself a submodule of the top umbrella `chirag127/oriz` at `guides/`.
+- Shared blog assets (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy
+  and blog rules, the new-hub template) live in `oriz-guides`, not here.
+- The hub is self-contained: nothing here uses a relative path outside the repo. The shared kit
+  comes from `vendor/*.tgz`.
+
 ## Stack
 
 - Next.js 16.5.1 App Router with `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/food'`.
