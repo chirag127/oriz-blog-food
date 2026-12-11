@@ -11,7 +11,7 @@ generated:
 
 ## Repository location (2026-12-11)
 
-- `chirag127/oriz-blog-food` is a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-food/`. That umbrella is a submodule of `chirag127/oriz` at `guides/`.
+- `chirag127/oriz-blog-food` is a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-food/`. That umbrella is a submodule of `chirag127/oriz-root` at `guides/`.
 - The build is self-contained. No script, config or CI step uses a path outside this repo. The oriz-kit packages come from `vendor/*.tgz` `file:` dependencies.
 
 ## Static export and routing
