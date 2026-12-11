@@ -47,7 +47,7 @@ if (!existsSync(root)) {
   process.exit(1);
 }
 
-createServer((req, res) => {
+const server = createServer((req, res) => {
   const url = new URL(req.url ?? '/', 'http://localhost');
   const fullPath = decodeURIComponent(url.pathname);
   if (fullPath === BASE_PATH) {
@@ -81,6 +81,10 @@ createServer((req, res) => {
     return;
   }
   send(res, join(root, '404.html'), 404);
-}).listen(port, '127.0.0.1', () => {
-  console.log(`Serving ${root} at http://127.0.0.1:${port}${BASE_PATH}/`);
+});
+server.listen(port, '127.0.0.1', () => {
+  // PORT=0 picks a free port; print the port the OS actually bound.
+  const address = server.address();
+  const bound = typeof address === 'object' && address ? address.port : port;
+  console.log(`Serving ${root} at http://127.0.0.1:${bound}${BASE_PATH}/`);
 });

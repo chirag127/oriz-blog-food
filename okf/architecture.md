@@ -25,7 +25,10 @@ generated:
 
 ## Layout and components
 
-- Header and left sidebar come from `@chirag127/layout` (`components/shell/SiteShell.tsx` + `BlogShell.tsx`). Nothing is sticky.
+- Header and left sidebar come from `@chirag127/layout` 0.2.0 (`components/shell/SiteShell.tsx` + `BlogShell.tsx`). Nothing is sticky.
+- The desktop sidebar collapses to a 56 px rail and peeks a 256 px overlay on hover or keyboard focus without moving main (kit default `collapsible`). The header gear links to `https://oriz.in/settings/`.
+- `app/globals.css` keeps the header search label on one line (`white-space: nowrap`): in layout 0.2.0, `md:not-sr-only` resets `white-space`, so the label wrapped. The label text is short ("Search guides...") so it fits the 224 px button.
+- The hub has no runtime AI features. TL;DR, related posts and glossary popovers are build-time only.
 - Left sidebar shows all 8 food categories as collapsible groups with their 52 subcategories and post counts.
 - Post pages render a build-time TL;DR box, an in-content collapsible TOC, the MDX body, tags, an ad slot gated by `sensitive: false`, build-time related posts, and a right-hand TOC powered by `fumadocs-core/toc`.
 - MDX compilation (`lib/mdx.ts`) runs at build time with `remark-gfm`, `github-slugger` heading IDs, `fumadocs-core/mdx-plugins/remark-mdx-mermaid`, and a build-time glossary remark plugin (`lib/glossary.ts` + `components/mdx/GlossaryTerm.tsx`).

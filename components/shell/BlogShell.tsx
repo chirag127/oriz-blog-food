@@ -40,7 +40,7 @@ export function BlogShell({ nav, footer, brandIcon, copyright, children }: BlogS
         linkComponent={Link}
         search={{
           bundlePath: `${BASE_PATH}/pagefind/`,
-          label: 'Search food guides...',
+          label: 'Search guides...',
           placeholder: 'Search food labels, pressure cookers, idli batter...',
           onNavigate: handleSearchNavigate,
         }}
