@@ -7,11 +7,6 @@
 @source "../node_modules/@chirag127/consent/dist";
 @source "../node_modules/@chirag127/ads/dist";
 
-/* layout 0.2.0: md:not-sr-only resets white-space, so the header search label wrapped to two lines. */
-.oriz-shell header [data-slot="search-label"] {
-  white-space: nowrap;
-}
-
 /* Validated categorical chart palette (light & dark selected steps, CVD Delta E > 26). */
 :root {
   --chart-1: #257de0;
